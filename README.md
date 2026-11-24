@@ -1,6 +1,8 @@
 ## 🛡️ Security Research & Disclosures
 
-I actively contribute to open-source security. Here is a notable vulnerability I discovered and reported:
+I actively contribute to open-source security. Here are selected vulnerabilities I discovered or co-discovered and reported.
+
+| [CVE-2026-123210](https://www.cve.org/CVERecord?id=CVE-2026-123210) | Joomla! CMS Media Manager filename validation | [Joomla! Security Advisory](https://developer.joomla.org/security-centre/1105-20261107-core-insufficient-file-extension-checks-in-com-media-rename-and-copy-actions.html) |
 
 | Security Advisory Credit [GHSA-m896-3fc6-2jf5](https://github.com/ZoneMinder/zoneminder/security/advisories/GHSA-m896-3fc6-2jf5 "ZoneMinder Advisory m896-3fc6-2jf5") | Exploit code [Zoneminder POC]( https://github.com/jasonbernier/ZoneMinder-POC) | ZoneMinder Git [ZoneMinder/zoneminder](https://github.com/ZoneMinder/zoneminder "ZoneMinder GitHub Repository") | 
 
